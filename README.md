@@ -50,7 +50,7 @@ CLI interface design
 
 1️⃣ Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/python-cli-car-rental.git
+git clone https://github.com/Nibrazu/python-cli-car-rental.git
 cd python-cli-car-rental
 
 2️⃣ Run the program
