@@ -1,0 +1,49 @@
+Byte-compiled / optimized / DLL files
+
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual environments
+
+venv/
+.env/
+.venv/
+
+Distribution / packaging
+
+build/
+dist/
+*.egg-info/
+
+Logs
+
+*.log
+
+OS files
+
+.DS_Store
+Thumbs.db
+
+IDE / Editor folders
+
+.vscode/
+.idea/
+
+Python cache / pytest
+
+.pytest_cache/
+.mypy_cache/
+
+Jupyter Notebook checkpoints (if ever used)
+
+.ipynb_checkpoints/
+
+Environment variables
+
+.env
+
+Coverage reports
+
+htmlcov/
+.coverage
